@@ -1,0 +1,6251 @@
+{
+    "id": "1559058400233390132",
+    "name": "Government 2",
+    "owner_id": "1353373278281924658",
+    "afk_timeout": 300,
+    "widget_enabled": false,
+    "verification_level": 0,
+    "default_message_notifications": 0,
+    "explicit_content_filter": 0,
+    "features": [],
+    "mfa_level": 0,
+    "system_channel_id": "0",
+    "system_channel_flags": 0,
+    "preferred_locale": "en-US",
+    "public_updates_channel_id": "0",
+    "nsfw_level": 0,
+    "premium_progress_bar_enabled": false,
+    "roles": [
+        {
+            "id": "1559058400233390132",
+            "name": "@everyone",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 0,
+            "permissions": "2248473465835073",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390133",
+            "name": "Approved",
+            "color": 3604225,
+            "colors": {
+                "primary_color": 3604225,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 1,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390134",
+            "name": "Revoked",
+            "color": 16711680,
+            "colors": {
+                "primary_color": 16711680,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 2,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390135",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 3,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390136",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 4,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390137",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 5,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390138",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 6,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400233390139",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 7,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881616",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 8,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881617",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 9,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881618",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 10,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881619",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 11,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881620",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 12,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881621",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 13,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881622",
+            "name": "Ticket Support",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 14,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881623",
+            "name": "Unverified",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 15,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881624",
+            "name": "Verified",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 16,
+            "permissions": "1720707884502593",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400610881625",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 17,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765460",
+            "name": "Republican",
+            "color": 14616070,
+            "colors": {
+                "primary_color": 14616070,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 18,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765461",
+            "name": "Independent",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 19,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765462",
+            "name": "Democratic",
+            "color": 39423,
+            "colors": {
+                "primary_color": 39423,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 20,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765463",
+            "name": "𝗠𝗖𝗥𝗣 | Florida Residents",
+            "color": 1363056,
+            "colors": {
+                "primary_color": 1363056,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 21,
+            "permissions": "35596793120321",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765464",
+            "name": "Orlando City",
+            "color": 8195310,
+            "colors": {
+                "primary_color": 8195310,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 22,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765465",
+            "name": "Miami City",
+            "color": 3462624,
+            "colors": {
+                "primary_color": 3462624,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 23,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765466",
+            "name": "State Government Officials",
+            "color": 2067276,
+            "colors": {
+                "primary_color": 2067276,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 24,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765467",
+            "name": "MCRP | Candidates",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 25,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765468",
+            "name": "MCRP | LEO Departments",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 26,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400648765469",
+            "name": "𝗟𝗘𝗢 | Law Enforcement",
+            "color": 662789,
+            "colors": {
+                "primary_color": 662789,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 27,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450954",
+            "name": "𝙼𝚌𝚛𝚙 : Government Officials",
+            "color": 2067276,
+            "colors": {
+                "primary_color": 2067276,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 28,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450955",
+            "name": "Former Government Officials",
+            "color": 1015301,
+            "colors": {
+                "primary_color": 1015301,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 29,
+            "permissions": "29360128",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450956",
+            "name": "Leader of Own Party",
+            "color": 1015301,
+            "colors": {
+                "primary_color": 1015301,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 30,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450957",
+            "name": "Republican Party Leader",
+            "color": 1015301,
+            "colors": {
+                "primary_color": 1015301,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 31,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450958",
+            "name": "Democratic Party Leader",
+            "color": 1015301,
+            "colors": {
+                "primary_color": 1015301,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 32,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450959",
+            "name": "MCRP | National Guard",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 33,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450960",
+            "name": "E1-E3 (Privates)",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 34,
+            "permissions": "1720707884371521",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450961",
+            "name": "E4-E7 (Trial Supervisors)",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 35,
+            "permissions": "1720707884371521",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450962",
+            "name": "Captain",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 36,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400682450963",
+            "name": "Major",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 37,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481610",
+            "name": "Lieutenant Colonel",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 38,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481611",
+            "name": "Colonel",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 39,
+            "permissions": "268436480",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481612",
+            "name": "Major General",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 40,
+            "permissions": "1099780066304",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481613",
+            "name": "Lieutenant General",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 41,
+            "permissions": "1409087966720",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481614",
+            "name": "General",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 42,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481615",
+            "name": "Commander in Chief",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 43,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481616",
+            "name": "Judicial Branch",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 44,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481617",
+            "name": "Chief Justice of the Supreme Court",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 45,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481618",
+            "name": "Attorney General",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 46,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400707481619",
+            "name": "Entrepreneurship Committee",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 47,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866172",
+            "name": "Ethics Committee",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 48,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866173",
+            "name": "Judiciary Committee",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 49,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866174",
+            "name": "Joint Economic Committee",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 50,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866175",
+            "name": "Homeland Security Committee",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 51,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866176",
+            "name": "Legislative Committees",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 52,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866177",
+            "name": "City Controller",
+            "color": 1015301,
+            "colors": {
+                "primary_color": 1015301,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 53,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866178",
+            "name": "Office of the City Council",
+            "color": 15603222,
+            "colors": {
+                "primary_color": 15603222,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 54,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866179",
+            "name": "Council Member",
+            "color": 13369344,
+            "colors": {
+                "primary_color": 13369344,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 55,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866180",
+            "name": "Council President",
+            "color": 13369344,
+            "colors": {
+                "primary_color": 13369344,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 56,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400715866181",
+            "name": "➥ 𝙼𝚌𝚛𝚙 : Office of the Mayor",
+            "color": 13369344,
+            "colors": {
+                "primary_color": 13369344,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 57,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106119",
+            "name": "Deputy Mayor",
+            "color": 13369344,
+            "colors": {
+                "primary_color": 13369344,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 58,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106120",
+            "name": "Mayor of Orlando",
+            "color": 15270145,
+            "colors": {
+                "primary_color": 15270145,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 59,
+            "permissions": "1721807559716815",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106121",
+            "name": "Mayor of Miami",
+            "color": 13369344,
+            "colors": {
+                "primary_color": 13369344,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 60,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106122",
+            "name": "County Commissioners",
+            "color": 15158332,
+            "colors": {
+                "primary_color": 15158332,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 61,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106123",
+            "name": "District 5",
+            "color": 2123412,
+            "colors": {
+                "primary_color": 2123412,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 62,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106124",
+            "name": "District 4",
+            "color": 2123412,
+            "colors": {
+                "primary_color": 2123412,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 63,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106125",
+            "name": "District 3",
+            "color": 2123412,
+            "colors": {
+                "primary_color": 2123412,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 64,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106126",
+            "name": "District 2",
+            "color": 2123412,
+            "colors": {
+                "primary_color": 2123412,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 65,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106127",
+            "name": "District 1",
+            "color": 2123412,
+            "colors": {
+                "primary_color": 2123412,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 66,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400783106128",
+            "name": "Representatives",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 67,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435108",
+            "name": "R | Minority Leader",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 68,
+            "permissions": "268436480",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435109",
+            "name": "R | Majority Leader",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 69,
+            "permissions": "268436480",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435110",
+            "name": "Speaker of the House",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 70,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435111",
+            "name": "State Senator",
+            "color": 11342935,
+            "colors": {
+                "primary_color": 11342935,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 71,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435112",
+            "name": "Minority Leader",
+            "color": 11342935,
+            "colors": {
+                "primary_color": 11342935,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 72,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435113",
+            "name": "Majority Leader",
+            "color": 11342935,
+            "colors": {
+                "primary_color": 11342935,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 73,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435114",
+            "name": "Senate President",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 74,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435115",
+            "name": "➥ 𝙼𝚌𝚛𝚙: Office of The Governor",
+            "color": 986895,
+            "colors": {
+                "primary_color": 986895,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 75,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435116",
+            "name": "Chief Financial Officer",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 76,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400795435117",
+            "name": "Commissioner of Law",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 77,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640222",
+            "name": "Commissioner of Agriculture",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 78,
+            "permissions": "845833779031560",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640223",
+            "name": "Secretary of State",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 79,
+            "permissions": "916271242743308",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640224",
+            "name": "Chief of Staff to the Governor",
+            "color": 11027200,
+            "colors": {
+                "primary_color": 11027200,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 80,
+            "permissions": "1374661119488",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640225",
+            "name": "➥ 𝗟𝗧 .𝗚 | Lieutenant Governor",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 81,
+            "permissions": "24",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640226",
+            "name": "➥ 𝗚 | Governor",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 82,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640227",
+            "name": "➥ 𝙼𝚌𝚛𝚙: Office of The President",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 83,
+            "permissions": "6755399914171838",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640228",
+            "name": "Deputy Chief of Staff to the President",
+            "color": 11027200,
+            "colors": {
+                "primary_color": 11027200,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 84,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640229",
+            "name": "Chief of Staff to the President",
+            "color": 11027200,
+            "colors": {
+                "primary_color": 11027200,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 85,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640230",
+            "name": "➥ VP | Vice President of the United States",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 86,
+            "permissions": "1721807559716807",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400837640231",
+            "name": "➥ P | President of the United States",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 87,
+            "permissions": "1721826619162615",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400858341407",
+            "name": "➥ NL |  Department Management",
+            "color": 986895,
+            "colors": {
+                "primary_color": 986895,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 88,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400858341408",
+            "name": ". (Perm x1)",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 89,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400858341409",
+            "name": "* (Perm x2)",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 90,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400858341410",
+            "name": "➥ 𝗠𝗖𝗥𝗣 |  Foundership Team",
+            "color": 986895,
+            "colors": {
+                "primary_color": 986895,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 91,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400858341411",
+            "name": "+",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 92,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1559058400858341412",
+            "name": "NLC Admin",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 93,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1586086062055493855",
+            "name": "Xenon",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 1,
+            "permissions": "8",
+            "managed": true,
+            "mentionable": false,
+            "tags": {
+                "bot_id": "416358583220043796"
+            },
+            "flags": 0
+        }
+    ],
+    "emojis": [],
+    "stickers": [],
+    "channels": [
+        {
+            "id": "1559058402682867813",
+            "type": 0,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                }
+            ],
+            "name": "rules"
+        },
+        {
+            "id": "1559058402682867814",
+            "type": 0,
+            "position": 1,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "moderator-only"
+        },
+        {
+            "id": "1559058402682867815",
+            "type": 4,
+            "position": 2,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "🛬 : Government Information"
+        },
+        {
+            "id": "1559058402682867816",
+            "type": 0,
+            "position": 3,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「✅」verification",
+            "parent_id": "1559058402682867815"
+        },
+        {
+            "id": "1559058402682867817",
+            "type": 0,
+            "position": 4,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📕」dashboard",
+            "parent_id": "1559058402682867815"
+        },
+        {
+            "id": "1559058402682867818",
+            "type": 0,
+            "position": 5,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「🚧」support",
+            "parent_id": "1559058402682867815"
+        },
+        {
+            "id": "1559058402682867819",
+            "type": 0,
+            "position": 6,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📔」government-structure",
+            "parent_id": "1559058402682867815"
+        },
+        {
+            "id": "1559058402682867820",
+            "type": 0,
+            "position": 7,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "68608",
+                    "deny": "268566528"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「✅」role-request",
+            "parent_id": "1559058402682867815"
+        },
+        {
+            "id": "1559058402682867821",
+            "type": 0,
+            "position": 8,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「👋」welcome",
+            "parent_id": "1559058402682867815"
+        },
+        {
+            "id": "1559058403152765038",
+            "type": 4,
+            "position": 9,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "18496"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                }
+            ],
+            "name": "👩🏽‍⚖️ : City Notifications"
+        },
+        {
+            "id": "1559058403152765039",
+            "type": 0,
+            "position": 10,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "18496"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                }
+            ],
+            "name": "「📣」announcements",
+            "parent_id": "1559058403152765038"
+        },
+        {
+            "id": "1559058403152765040",
+            "type": 0,
+            "position": 11,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "18496"
+                },
+                {
+                    "id": "1559058400682450954",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "268437520"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                }
+            ],
+            "name": "「🏛️」city-updates",
+            "parent_id": "1559058403152765038"
+        },
+        {
+            "id": "1559058403152765041",
+            "type": 0,
+            "position": 12,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400682450954",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "268437520"
+                },
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "18496"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                }
+            ],
+            "name": "「🗳️」elections",
+            "parent_id": "1559058403152765038"
+        },
+        {
+            "id": "1559058403152765042",
+            "type": 0,
+            "position": 13,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "18496"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "66560",
+                    "deny": "268568576"
+                }
+            ],
+            "name": "「📝」press-release",
+            "parent_id": "1559058403152765038"
+        },
+        {
+            "id": "1559058403152765043",
+            "type": 4,
+            "position": 14,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": ": Community Hub"
+        },
+        {
+            "id": "1559058403152765044",
+            "type": 0,
+            "position": 15,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」general",
+            "last_message_id": "1560739918920163440",
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403152765045",
+            "type": 0,
+            "position": 16,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📸」media",
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403152765046",
+            "type": 0,
+            "position": 17,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400682450954",
+                    "type": 0,
+                    "allow": "379968",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "35840",
+                    "deny": "64"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」candidates-chat",
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403152765047",
+            "type": 0,
+            "position": 18,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "51264"
+                },
+                {
+                    "id": "1559058400682450954",
+                    "type": 0,
+                    "allow": "379968",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765467",
+                    "type": 0,
+                    "allow": "35840",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「💬」candidates-campaigning",
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403731705866",
+            "type": 0,
+            "position": 19,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「🤖」cmds",
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403731705867",
+            "type": 0,
+            "position": 20,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403731705868",
+            "type": 2,
+            "position": 21,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Voice 1",
+            "bitrate": 64000,
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403731705869",
+            "type": 2,
+            "position": 22,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Voice 2",
+            "bitrate": 64000,
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403731705870",
+            "type": 2,
+            "position": 23,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "49216"
+                },
+                {
+                    "id": "1559058400610881624",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Waiting Room",
+            "bitrate": 64000,
+            "parent_id": "1559058403152765043"
+        },
+        {
+            "id": "1559058403731705871",
+            "type": 4,
+            "position": 24,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "🇺🇸 : State Government"
+        },
+        {
+            "id": "1559058403731705872",
+            "type": 0,
+            "position": 25,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📣」state-announcement",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058403731705873",
+            "type": 0,
+            "position": 26,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「💬」gov-chat",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058403731705874",
+            "type": 0,
+            "position": 27,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「⚖️」executive-orders",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058404285222932",
+            "type": 0,
+            "position": 28,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📋」cabinet-agenda",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058404285222933",
+            "type": 0,
+            "position": 29,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📕」emergency-declarations",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058404285222934",
+            "type": 0,
+            "position": 30,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058404285222935",
+            "type": 0,
+            "position": 31,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "promotions",
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058404285222936",
+            "type": 2,
+            "position": 32,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Governor Office",
+            "bitrate": 64000,
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058405220548648",
+            "type": 2,
+            "position": 33,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Lt Governor Office",
+            "bitrate": 64000,
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058405220548649",
+            "type": 2,
+            "position": 34,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400648765466",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」State Meetings",
+            "bitrate": 64000,
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058405220548650",
+            "type": 2,
+            "position": 35,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "52429312",
+                    "deny": "806355985"
+                }
+            ],
+            "name": "「📞」Secretary Of State Office",
+            "bitrate": 64000,
+            "parent_id": "1559058403731705871"
+        },
+        {
+            "id": "1559058405220548651",
+            "type": 4,
+            "position": 36,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "Legislative Branch"
+        },
+        {
+            "id": "1559058405220548652",
+            "type": 15,
+            "position": 37,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400837640225",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1051648"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435114",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435110",
+                    "type": 0,
+                    "allow": "3136",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640223",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📜」congressional-districts",
+            "topic": "Don't speak in this channel, please.",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405220548653",
+            "type": 0,
+            "position": 38,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435114",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📜」legislative-meetings",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405220548654",
+            "type": 0,
+            "position": 39,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📜」legislative-chat",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607612",
+            "type": 0,
+            "position": 40,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📜」legislative-information",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607613",
+            "type": 0,
+            "position": 41,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400795435114",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📜」legislative-heads",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607614",
+            "type": 0,
+            "position": 42,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📜」legislative-voting",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607615",
+            "type": 0,
+            "position": 43,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607616",
+            "type": 2,
+            "position": 44,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📜」Legislative Office",
+            "bitrate": 64000,
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607617",
+            "type": 2,
+            "position": 45,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📜」Meeting Room",
+            "bitrate": 64000,
+            "parent_id": "1559058405220548651"
+        },
+        {
+            "id": "1559058405715607618",
+            "type": 4,
+            "position": 46,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "🏛️ | House of Representatives"
+        },
+        {
+            "id": "1559058405715607619",
+            "type": 0,
+            "position": 47,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📣」house-announcements",
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058405715607620",
+            "type": 0,
+            "position": 48,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📋」rep-agenda",
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058405715607621",
+            "type": 0,
+            "position": 49,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📜」pending-bills",
+            "rate_limit_per_user": 5,
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406193504276",
+            "type": 0,
+            "position": 50,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」rep-chat",
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406193504277",
+            "type": 0,
+            "position": 51,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📊」meeting-schedules",
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406193504278",
+            "type": 0,
+            "position": 52,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406193504279",
+            "type": 2,
+            "position": 53,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Speaker of the House's Office",
+            "bitrate": 64000,
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406193504280",
+            "type": 2,
+            "position": 54,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Representatives Office",
+            "bitrate": 64000,
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406193504281",
+            "type": 2,
+            "position": 55,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435109",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435108",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106128",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Representatives Meeting",
+            "bitrate": 64000,
+            "parent_id": "1559058405715607618"
+        },
+        {
+            "id": "1559058406650810368",
+            "type": 4,
+            "position": 56,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "🏛️ | State Senators"
+        },
+        {
+            "id": "1559058406650810369",
+            "type": 0,
+            "position": 57,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📣」senate-announcements",
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058406650810370",
+            "type": 0,
+            "position": 58,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📋」senate-agenda",
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058406650810371",
+            "type": 0,
+            "position": 59,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📜」pending-bills",
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407216906281",
+            "type": 0,
+            "position": 60,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」sen-chat",
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407216906282",
+            "type": 0,
+            "position": 61,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📊」meeting-schedules",
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407216906283",
+            "type": 0,
+            "position": 62,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407216906284",
+            "type": 2,
+            "position": 63,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Senate President Office",
+            "bitrate": 64000,
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407216906285",
+            "type": 2,
+            "position": 64,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Senator's Office",
+            "bitrate": 64000,
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407216906286",
+            "type": 2,
+            "position": 65,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400795435111",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640231",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640224",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640230",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435112",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341412",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435113",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Senate Meeting",
+            "bitrate": 64000,
+            "parent_id": "1559058406650810368"
+        },
+        {
+            "id": "1559058407716290671",
+            "type": 4,
+            "position": 66,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400682450954",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "District Private chat"
+        },
+        {
+            "id": "1559058407716290672",
+            "type": 0,
+            "position": 67,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106127",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "district-1-private-chat",
+            "parent_id": "1559058407716290671"
+        },
+        {
+            "id": "1559058407716290673",
+            "type": 0,
+            "position": 68,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106126",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "district-2-private-chat",
+            "parent_id": "1559058407716290671"
+        },
+        {
+            "id": "1559058407716290674",
+            "type": 0,
+            "position": 69,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106125",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "district-3-private-chat",
+            "parent_id": "1559058407716290671"
+        },
+        {
+            "id": "1559058407716290676",
+            "type": 0,
+            "position": 70,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400783106124",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "district-4-private-chat",
+            "parent_id": "1559058407716290671"
+        },
+        {
+            "id": "1559058407716290677",
+            "type": 0,
+            "position": 71,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400783106123",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "district-5-private-chat",
+            "parent_id": "1559058407716290671"
+        },
+        {
+            "id": "1559058407716290678",
+            "type": 4,
+            "position": 72,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                }
+            ],
+            "name": "🪪 : Mayor of Miami Administration"
+        },
+        {
+            "id": "1559058408190124062",
+            "type": 0,
+            "position": 73,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400715866180",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📣」announcement",
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124063",
+            "type": 15,
+            "position": 74,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📚」city-districts",
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124064",
+            "type": 0,
+            "position": 75,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」chat",
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124065",
+            "type": 0,
+            "position": 76,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📋」administration-agenda",
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124067",
+            "type": 0,
+            "position": 77,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124068",
+            "type": 2,
+            "position": 78,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Mayor Office",
+            "bitrate": 64000,
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124069",
+            "type": 2,
+            "position": 79,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Deputy Mayor Office",
+            "bitrate": 64000,
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408190124070",
+            "type": 2,
+            "position": 80,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Meeting Room",
+            "bitrate": 64000,
+            "parent_id": "1559058407716290678"
+        },
+        {
+            "id": "1559058408701960242",
+            "type": 4,
+            "position": 81,
+            "name": "🪪 : Mayor of Orlando Administration"
+        },
+        {
+            "id": "1559058408701960243",
+            "type": 15,
+            "position": 82,
+            "name": "「📚」city-districts",
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058408701960244",
+            "type": 0,
+            "position": 83,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400715866180",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📣」announcement",
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058408701960245",
+            "type": 0,
+            "position": 84,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」chat",
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058408701960246",
+            "type": 0,
+            "position": 85,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400715866176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400682450956",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📋」administration-agenda",
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058408701960247",
+            "type": 0,
+            "position": 86,
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058409251278888",
+            "type": 2,
+            "position": 87,
+            "name": "「📞」City Mayor Office",
+            "bitrate": 64000,
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058409251278889",
+            "type": 2,
+            "position": 88,
+            "name": "「📞」Deputy Mayor Office",
+            "bitrate": 64000,
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058409251278890",
+            "type": 2,
+            "position": 89,
+            "name": "「📞」Meeting Room",
+            "bitrate": 64000,
+            "parent_id": "1559058408701960242"
+        },
+        {
+            "id": "1559058409251278891",
+            "type": 4,
+            "position": 90,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「📔」 Homeland Security Committee"
+        },
+        {
+            "id": "1559058409251278892",
+            "type": 0,
+            "position": 91,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「📔」hs-committee-info",
+            "parent_id": "1559058409251278891"
+        },
+        {
+            "id": "1559058409251278893",
+            "type": 0,
+            "position": 92,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「📔」hs-chat",
+            "parent_id": "1559058409251278891"
+        },
+        {
+            "id": "1559058409733619792",
+            "type": 0,
+            "position": 93,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「📔」hs-annoucements",
+            "parent_id": "1559058409251278891"
+        },
+        {
+            "id": "1559058409733619793",
+            "type": 0,
+            "position": 94,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058409251278891"
+        },
+        {
+            "id": "1559058409733619795",
+            "type": 2,
+            "position": 95,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「📞」HS Committee VC",
+            "bitrate": 64000,
+            "parent_id": "1559058409251278891"
+        },
+        {
+            "id": "1559058409733619796",
+            "type": 2,
+            "position": 96,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「📞」Operations Briefing",
+            "bitrate": 64000,
+            "parent_id": "1559058409251278891"
+        },
+        {
+            "id": "1559058409733619797",
+            "type": 4,
+            "position": 97,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「🛝」 Ethics Committee"
+        },
+        {
+            "id": "1559058409733619798",
+            "type": 0,
+            "position": 98,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016163152"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「🛝」ethics-committee-info",
+            "parent_id": "1559058409733619797"
+        },
+        {
+            "id": "1559058409733619799",
+            "type": 0,
+            "position": 99,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「🛝」ethics-chat",
+            "parent_id": "1559058409733619797"
+        },
+        {
+            "id": "1559058410216095845",
+            "type": 0,
+            "position": 100,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162128"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「🛝」ethics-annoucements",
+            "parent_id": "1559058409733619797"
+        },
+        {
+            "id": "1559058410216095846",
+            "type": 0,
+            "position": 101,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058409733619797"
+        },
+        {
+            "id": "1559058410216095847",
+            "type": 2,
+            "position": 102,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📞」Ethics Committee VC",
+            "bitrate": 64000,
+            "parent_id": "1559058409733619797"
+        },
+        {
+            "id": "1559058410216095848",
+            "type": 2,
+            "position": 103,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📞」Committee Meeting",
+            "bitrate": 64000,
+            "parent_id": "1559058409733619797"
+        },
+        {
+            "id": "1559058410216095849",
+            "type": 4,
+            "position": 104,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💲」Entrepreneurship Committee"
+        },
+        {
+            "id": "1559058410216095850",
+            "type": 0,
+            "position": 105,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💲」ec-annoucements",
+            "parent_id": "1559058410216095849"
+        },
+        {
+            "id": "1559058410216095851",
+            "type": 0,
+            "position": 106,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💲」ec-chat",
+            "parent_id": "1559058410216095849"
+        },
+        {
+            "id": "1559058410216095852",
+            "type": 0,
+            "position": 107,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💲」ec-information",
+            "parent_id": "1559058410216095849"
+        },
+        {
+            "id": "1559058410216095853",
+            "type": 0,
+            "position": 108,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058410216095849"
+        },
+        {
+            "id": "1559058410216095854",
+            "type": 2,
+            "position": 109,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Entrepreneurship VC",
+            "bitrate": 64000,
+            "parent_id": "1559058410216095849"
+        },
+        {
+            "id": "1559058410618753134",
+            "type": 4,
+            "position": 110,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "🪖 : National Guard"
+        },
+        {
+            "id": "1559058410618753135",
+            "type": 0,
+            "position": 111,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「🪖」information",
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753136",
+            "type": 0,
+            "position": 112,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「🪖」enlistments",
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753137",
+            "type": 0,
+            "position": 113,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「🪖」chat",
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753138",
+            "type": 0,
+            "position": 114,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「🪖」activation",
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753139",
+            "type": 0,
+            "position": 115,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "「🪖」annoucements",
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753140",
+            "type": 0,
+            "position": 116,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753141",
+            "type": 2,
+            "position": 117,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481616",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400648765463",
+                    "type": 0,
+                    "allow": "65537",
+                    "deny": "3016162640"
+                },
+                {
+                    "id": "1559058400707481617",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400682450959",
+                    "type": 0,
+                    "allow": "3146752",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「🪖」National Guard Lounge",
+            "bitrate": 64000,
+            "parent_id": "1559058410618753134"
+        },
+        {
+            "id": "1559058410618753142",
+            "type": 4,
+            "position": 118,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "County Commissioners"
+        },
+        {
+            "id": "1559058410618753143",
+            "type": 0,
+            "position": 119,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640226",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「💯」coms-annoucements",
+            "parent_id": "1559058410618753142"
+        },
+        {
+            "id": "1559058410924941364",
+            "type": 0,
+            "position": 120,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "「📚」information",
+            "parent_id": "1559058410618753142"
+        },
+        {
+            "id": "1559058410924941365",
+            "type": 0,
+            "position": 121,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📊」meetings-request",
+            "parent_id": "1559058410618753142"
+        },
+        {
+            "id": "1559058410924941366",
+            "type": 0,
+            "position": 122,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「💬」chat",
+            "parent_id": "1559058410618753142"
+        },
+        {
+            "id": "1559058410924941367",
+            "type": 0,
+            "position": 123,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1559058410618753142"
+        },
+        {
+            "id": "1559058410924941368",
+            "type": 2,
+            "position": 124,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400783106122",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "「📞」Board Meeting Room",
+            "bitrate": 64000,
+            "parent_id": "1559058410618753142"
+        },
+        {
+            "id": "1559058410924941369",
+            "type": 4,
+            "position": 125,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "Archives"
+        },
+        {
+            "id": "1559058410924941370",
+            "type": 0,
+            "position": 126,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📣」archived-announcements",
+            "parent_id": "1559058410924941369"
+        },
+        {
+            "id": "1559058410924941371",
+            "type": 0,
+            "position": 127,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「✔️」archived-reports",
+            "parent_id": "1559058410924941369"
+        },
+        {
+            "id": "1559058410924941372",
+            "type": 0,
+            "position": 128,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「❌」closed-cases",
+            "parent_id": "1559058410924941369"
+        },
+        {
+            "id": "1559058410924941373",
+            "type": 0,
+            "position": 129,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「❌」old-meetings",
+            "parent_id": "1559058410924941369"
+        },
+        {
+            "id": "1559058411318935675",
+            "type": 0,
+            "position": 130,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "「📑」historic-records",
+            "parent_id": "1559058410924941369"
+        },
+        {
+            "id": "1559058411318935676",
+            "type": 4,
+            "position": 131,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481613",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1559058400707481610",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "🏛️ : General Assistance"
+        },
+        {
+            "id": "1559058411318935677",
+            "type": 0,
+            "position": 132,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400858341408",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "68672"
+                },
+                {
+                    "id": "1559058400610881622",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                }
+            ],
+            "name": "government-support-ticket-panel-202",
+            "topic": "Created at <t:1789845944:f>",
+            "parent_id": "1559058411318935676"
+        },
+        {
+            "id": "1559058411318935678",
+            "type": 0,
+            "position": 133,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400858341408",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "68672"
+                },
+                {
+                    "id": "1559058400610881622",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                }
+            ],
+            "name": "government-support-ticket-panel-205",
+            "topic": "Created at <t:1789997347:f>",
+            "parent_id": "1559058411318935676"
+        },
+        {
+            "id": "1559058411318935679",
+            "type": 4,
+            "position": 134,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400707481614",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400682450963",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400715866178",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "Office of the City Council Support"
+        },
+        {
+            "id": "1559058411318935680",
+            "type": 4,
+            "position": 135,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400707481615",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400682450962",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "Role Inquiry Support"
+        },
+        {
+            "id": "1559058411318935681",
+            "type": 0,
+            "position": 136,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341408",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "68672"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640227",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                }
+            ],
+            "name": "role-inquiry-taylor29138",
+            "topic": "Created at <t:1788295456:f>",
+            "parent_id": "1559058411318935680"
+        },
+        {
+            "id": "1559058411318935682",
+            "type": 0,
+            "position": 137,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341408",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "68672"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640227",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                }
+            ],
+            "name": "role-inquiry-dinooptimal",
+            "topic": "Created at <t:1789418019:f>",
+            "parent_id": "1559058411318935680"
+        },
+        {
+            "id": "1559058411318935683",
+            "type": 0,
+            "position": 138,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866181",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341408",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "68672"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400837640227",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                }
+            ],
+            "name": "role-inquiry-hbomb0108",
+            "topic": "Created at <t:1789953273:f>",
+            "parent_id": "1559058411318935680"
+        },
+        {
+            "id": "1559058411763535883",
+            "type": 4,
+            "position": 139,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400837640225",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341411",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640226",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                }
+            ],
+            "name": "Admin"
+        },
+        {
+            "id": "1559058411763535884",
+            "type": 0,
+            "position": 140,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400837640225",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341411",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1559058400837640226",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400795435115",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341410",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400858341407",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "0"
+                }
+            ],
+            "name": "「」dyno-logs",
+            "parent_id": "1559058411763535883"
+        },
+        {
+            "id": "1559058412266856610",
+            "type": 4,
+            "position": 141,
+            "permission_overwrites": [
+                {
+                    "id": "1559058400715866172",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1559058400233390132",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "Ethics Committee Support"
+        }
+    ]
+}

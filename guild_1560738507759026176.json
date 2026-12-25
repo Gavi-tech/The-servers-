@@ -1,0 +1,4721 @@
+{
+    "id": "1560738507759026176",
+    "name": "Government",
+    "icon": "5a832c124652a8d9730738dbdcd88f32",
+    "owner_id": "1353373278281924658",
+    "afk_timeout": 300,
+    "widget_enabled": false,
+    "verification_level": 0,
+    "default_message_notifications": 0,
+    "explicit_content_filter": 0,
+    "features": [],
+    "mfa_level": 0,
+    "system_channel_id": "0",
+    "system_channel_flags": 0,
+    "preferred_locale": "en-US",
+    "public_updates_channel_id": "0",
+    "nsfw_level": 0,
+    "premium_progress_bar_enabled": false,
+    "roles": [
+        {
+            "id": "1560738507759026176",
+            "name": "@everyone",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 0,
+            "permissions": "2248473465835073",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026177",
+            "name": "🌺",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 2,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026178",
+            "name": "Ownership",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 3,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026179",
+            "name": "Department Oversight",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 4,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026180",
+            "name": "Quarantine",
+            "color": 15548997,
+            "colors": {
+                "primary_color": 15548997,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 5,
+            "permissions": "2222085186637377",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026181",
+            "name": "Discohook Utils",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 6,
+            "permissions": "1127930151693336",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026182",
+            "name": "RoleSync",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 7,
+            "permissions": "268451976",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026183",
+            "name": "Frenkins Operations",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 8,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026184",
+            "name": "💐",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 9,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507759026185",
+            "name": "Governor",
+            "color": 12951641,
+            "colors": {
+                "primary_color": 12951641,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 10,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554089",
+            "name": "Lieutenant Governor",
+            "color": 12951641,
+            "colors": {
+                "primary_color": 12951641,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 11,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554090",
+            "name": "State Attorney General",
+            "color": 14793071,
+            "colors": {
+                "primary_color": 14793071,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 12,
+            "permissions": "67108872",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554091",
+            "name": "Chief Assistant Attorney General",
+            "color": 14990449,
+            "colors": {
+                "primary_color": 14990449,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 13,
+            "permissions": "4804295387442674",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554092",
+            "name": "Governor's Secretary",
+            "color": 12748111,
+            "colors": {
+                "primary_color": 12748111,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 14,
+            "permissions": "2814749838417928",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554093",
+            "name": "Server Bots",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 15,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554094",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 16,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554095",
+            "name": "Secretary of State",
+            "color": 4986133,
+            "colors": {
+                "primary_color": 4986133,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 17,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554096",
+            "name": "Chief Inspector General",
+            "color": 327937,
+            "colors": {
+                "primary_color": 327937,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 18,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554097",
+            "name": "State Executive Branch",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 19,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507767554098",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 20,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263966",
+            "name": "6th Circuit Court Judge",
+            "color": 1068683,
+            "colors": {
+                "primary_color": 1068683,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 21,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263967",
+            "name": "County Court Judge",
+            "color": 1068683,
+            "colors": {
+                "primary_color": 1068683,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 22,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263968",
+            "name": "Judge",
+            "color": 735849,
+            "colors": {
+                "primary_color": 735849,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 23,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263969",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 24,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263970",
+            "name": "FDPS | Executive Director",
+            "color": 3623576,
+            "colors": {
+                "primary_color": 3623576,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 25,
+            "permissions": "335544376",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263971",
+            "name": "FDPS | Assistant Director",
+            "color": 2636158,
+            "colors": {
+                "primary_color": 2636158,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 26,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263972",
+            "name": "FDPS | Supervisory Agent",
+            "color": 1582424,
+            "colors": {
+                "primary_color": 1582424,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 27,
+            "permissions": "131072",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263973",
+            "name": "FDPS | Special Agent",
+            "color": 1582424,
+            "colors": {
+                "primary_color": 1582424,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 28,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263974",
+            "name": "FDPS | Senior Field Agent",
+            "color": 1582424,
+            "colors": {
+                "primary_color": 1582424,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 29,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507780263975",
+            "name": "FDPS | Field Agent",
+            "color": 1582424,
+            "colors": {
+                "primary_color": 1582424,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 30,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588941",
+            "name": "Frenkins Department of Public Safety",
+            "color": 1582424,
+            "colors": {
+                "primary_color": 1582424,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 31,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588942",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 32,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588943",
+            "name": "Rapid Incident Prevention & Emergency Response",
+            "color": 6790080,
+            "colors": {
+                "primary_color": 6790080,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 33,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588944",
+            "name": "RIPER | Command",
+            "color": 6790080,
+            "colors": {
+                "primary_color": 6790080,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 34,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588945",
+            "name": "RIPER | Operator",
+            "color": 6790080,
+            "colors": {
+                "primary_color": 6790080,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 35,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588946",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 36,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588947",
+            "name": "FDPS | Probationary Agent",
+            "color": 1582424,
+            "colors": {
+                "primary_color": 1582424,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 37,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588948",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 38,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588949",
+            "name": "Team Leader",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 39,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507792588950",
+            "name": "Governors Detail",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 40,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552258",
+            "name": "Lt. Governors Detail",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 41,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552259",
+            "name": "EVOC Certified",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 42,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552260",
+            "name": "Firearms Certified",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 43,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552261",
+            "name": "Long Rifle Certified",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 44,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552262",
+            "name": "Accelerated Development Program",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 45,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552263",
+            "name": "Field Training Required",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 46,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552264",
+            "name": "Interview Evaluation Required",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 47,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552265",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 48,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552266",
+            "name": "Special Magistrate",
+            "color": 7419530,
+            "colors": {
+                "primary_color": 7419530,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 49,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507813552267",
+            "name": "District Attorney",
+            "color": 2003199,
+            "colors": {
+                "primary_color": 2003199,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 50,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693669",
+            "name": "Prosecutor",
+            "color": 6730751,
+            "colors": {
+                "primary_color": 6730751,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 51,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693670",
+            "name": "Public Defender",
+            "color": 2647674,
+            "colors": {
+                "primary_color": 2647674,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 52,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693671",
+            "name": "Press Secretary",
+            "color": 1065047,
+            "colors": {
+                "primary_color": 1065047,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 53,
+            "permissions": "32768",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693672",
+            "name": "Bailiff",
+            "color": 3066993,
+            "colors": {
+                "primary_color": 3066993,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 54,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693673",
+            "name": "County Clerk",
+            "color": 6323595,
+            "colors": {
+                "primary_color": 6323595,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 55,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693674",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯ copy",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 56,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693675",
+            "name": "Georgia State Patrol",
+            "color": 9859376,
+            "colors": {
+                "primary_color": 9859376,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 57,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693676",
+            "name": "Frenkins County Sheriffs Office",
+            "color": 1850155,
+            "colors": {
+                "primary_color": 1850155,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 58,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693677",
+            "name": "Frenkins Fish and Wildlife Conservation",
+            "color": 1146986,
+            "colors": {
+                "primary_color": 1146986,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 59,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507859693678",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 60,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733089",
+            "name": "Health Inspector",
+            "color": 55295,
+            "colors": {
+                "primary_color": 55295,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 61,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733090",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 62,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733091",
+            "name": "Civilian Director",
+            "color": 378362,
+            "colors": {
+                "primary_color": 378362,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 63,
+            "permissions": "805494784",
+            "managed": false,
+            "mentionable": true,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733092",
+            "name": "Civilian Deputy Director",
+            "color": 378362,
+            "colors": {
+                "primary_color": 378362,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 64,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733093",
+            "name": "Civilian Directive Team",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 65,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733094",
+            "name": "Civilian Manager",
+            "color": 16750848,
+            "colors": {
+                "primary_color": 16750848,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 66,
+            "permissions": "536870912",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733095",
+            "name": "Civilian Assistant Manager",
+            "color": 16750848,
+            "colors": {
+                "primary_color": 16750848,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 67,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733096",
+            "name": "Civilian Management Team",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 68,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733097",
+            "name": "Civilian Senior Advisor",
+            "color": 8371037,
+            "colors": {
+                "primary_color": 8371037,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 69,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507876733098",
+            "name": "Civilian Advisor",
+            "color": 8371037,
+            "colors": {
+                "primary_color": 8371037,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 70,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060540",
+            "name": "Civilian Trial Advisor",
+            "color": 7419530,
+            "colors": {
+                "primary_color": 7419530,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 71,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060541",
+            "name": "Civilian Advisory Team",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 72,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060542",
+            "name": "Civilian Operations Staff",
+            "color": 10070709,
+            "colors": {
+                "primary_color": 10070709,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 73,
+            "permissions": "16384",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060543",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 74,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060544",
+            "name": "Registered Civilian",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 75,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": true,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060545",
+            "name": "Business Owner",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 76,
+            "permissions": "16385",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060546",
+            "name": "Faction Owner",
+            "color": 16777215,
+            "colors": {
+                "primary_color": 16777215,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 77,
+            "permissions": "16385",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060547",
+            "name": "Business Permit",
+            "color": 1408190,
+            "colors": {
+                "primary_color": 1408190,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 78,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060548",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 79,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507927060549",
+            "name": "Verified",
+            "color": 3066993,
+            "colors": {
+                "primary_color": 3066993,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 80,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360981",
+            "name": "Unverified",
+            "color": 16711680,
+            "colors": {
+                "primary_color": 16711680,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 81,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360982",
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 82,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360983",
+            "name": "Melonly",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 83,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360984",
+            "name": "Office Key's",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 84,
+            "permissions": "321057432011264",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360985",
+            "name": "Governor Office Key",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 85,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360986",
+            "name": "LT Governor  Office Key",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 86,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360987",
+            "name": "Secretary of States Office Key",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 87,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360988",
+            "name": "Attorney General Office Key",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 88,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360989",
+            "name": "Frenkins Government",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 89,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738507960360990",
+            "name": "Bar-Certified",
+            "color": 5533306,
+            "colors": {
+                "primary_color": 5533306,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 90,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016094",
+            "name": "Server Booster",
+            "color": 16023551,
+            "colors": {
+                "primary_color": 16023551,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 91,
+            "permissions": "2222085186637377",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016095",
+            "name": "Circle",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 92,
+            "permissions": "1023929598",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016096",
+            "name": "Tickets v2",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 93,
+            "permissions": "121064910040",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016097",
+            "name": "FDLE Operations",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 94,
+            "permissions": "8",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016098",
+            "name": "FDLE Blacklisted",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 95,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016099",
+            "name": "Ticket Tool",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 96,
+            "permissions": "2416045072",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1560738508061016100",
+            "name": "Server Helper",
+            "color": 200213,
+            "colors": {
+                "primary_color": 200213,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 97,
+            "permissions": "1721826619162615",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1566950775882522647",
+            "name": "Bryce",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 1,
+            "permissions": "8",
+            "managed": true,
+            "mentionable": false,
+            "tags": {
+                "bot_id": "1540487023230590986"
+            },
+            "flags": 0
+        },
+        {
+            "id": "1586084572934971404",
+            "name": "Xenon",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 98,
+            "permissions": "8",
+            "managed": true,
+            "mentionable": false,
+            "tags": {
+                "bot_id": "416358583220043796"
+            },
+            "flags": 0
+        }
+    ],
+    "emojis": [],
+    "stickers": [],
+    "channels": [
+        {
+            "id": "1560738508723855401",
+            "type": 0,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2112"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                }
+            ],
+            "name": "verification"
+        },
+        {
+            "id": "1560738508723855402",
+            "type": 0,
+            "position": 1,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "fine-requests"
+        },
+        {
+            "id": "1560738508723855404",
+            "type": 4,
+            "position": 3,
+            "name": "Public Defender Request"
+        },
+        {
+            "id": "1560738508723855405",
+            "type": 0,
+            "position": 4,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360990",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507859693670",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "law-req",
+            "parent_id": "1560738508723855404"
+        },
+        {
+            "id": "1560738509063585963",
+            "type": 4,
+            "position": 9,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "FDLE Assistance"
+        },
+        {
+            "id": "1560738509063585966",
+            "type": 4,
+            "position": 12,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507767554092",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "Legislative  Support"
+        },
+        {
+            "id": "1560738509063585967",
+            "type": 4,
+            "position": 13,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "51264"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "Information"
+        },
+        {
+            "id": "1560738509063585968",
+            "type": 0,
+            "position": 14,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2112"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "community-announcements",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509063585969",
+            "type": 0,
+            "position": 15,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "51264"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "dashboard",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509063585970",
+            "type": 0,
+            "position": 16,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507927060544",
+                    "type": 0,
+                    "allow": "1025",
+                    "deny": "805619792"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "documents-and-forms",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509063585971",
+            "type": 0,
+            "position": 17,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060544",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "assistance",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509063585972",
+            "type": 0,
+            "position": 18,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1088"
+                },
+                {
+                    "id": "1560738507859693671",
+                    "type": 0,
+                    "allow": "43072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "press-room",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509440950453",
+            "type": 0,
+            "position": 19,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263971",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "shouts",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509440950454",
+            "type": 0,
+            "position": 20,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "51264"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "66561",
+                    "deny": "7314275152"
+                }
+            ],
+            "name": "penal-codes",
+            "parent_id": "1560738509063585967"
+        },
+        {
+            "id": "1560738509440950455",
+            "type": 4,
+            "position": 21,
+            "name": "Government"
+        },
+        {
+            "id": "1560738509440950456",
+            "type": 0,
+            "position": 22,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060544",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "51264"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2112"
+                }
+            ],
+            "name": "case-filing",
+            "parent_id": "1560738509440950455"
+        },
+        {
+            "id": "1560738509440950457",
+            "type": 4,
+            "position": 23,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2112"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "Community"
+        },
+        {
+            "id": "1560738509440950458",
+            "type": 0,
+            "position": 24,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2112"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "general-chat",
+            "last_message_id": "1566950750402257137",
+            "parent_id": "1560738509440950457"
+        },
+        {
+            "id": "1560738509440950459",
+            "type": 0,
+            "position": 25,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2112"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "media",
+            "topic": "Photos of things (IRL, ERLC, Other games)",
+            "parent_id": "1560738509440950457"
+        },
+        {
+            "id": "1560738509440950460",
+            "type": 0,
+            "position": 26,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507960360981",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2112"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "commands",
+            "topic": "Bot commands, Use this for any commands within the server!",
+            "parent_id": "1560738509440950457"
+        },
+        {
+            "id": "1560738509440950461",
+            "type": 4,
+            "position": 27,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507767554091",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507767554096",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507767554095",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507767554090",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "Department Of State"
+        },
+        {
+            "id": "1560738509440950462",
+            "type": 0,
+            "position": 28,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507767554091",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507767554096",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507767554090",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507767554095",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "voter-registration",
+            "parent_id": "1560738509440950461"
+        },
+        {
+            "id": "1560738509776621730",
+            "type": 0,
+            "position": 29,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507767554091",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507767554090",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507767554096",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507767554095",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "campaign-trail",
+            "parent_id": "1560738509440950461"
+        },
+        {
+            "id": "1560738509776621731",
+            "type": 4,
+            "position": 30,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "Civilian Operations"
+        },
+        {
+            "id": "1560738509776621732",
+            "type": 0,
+            "position": 31,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "application",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621733",
+            "type": 0,
+            "position": 32,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "application-results",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621734",
+            "type": 0,
+            "position": 33,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "805309456",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "announcements",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621735",
+            "type": 0,
+            "position": 34,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621736",
+            "type": 0,
+            "position": 35,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "805309456",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060545",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "business-advertising",
+            "rate_limit_per_user": 700,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621737",
+            "type": 0,
+            "position": 36,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507927060546",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "faction-advertising",
+            "rate_limit_per_user": 700,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621738",
+            "type": 0,
+            "position": 37,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507960360990",
+                    "type": 0,
+                    "allow": "3073",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060544",
+                    "type": 0,
+                    "allow": "1025",
+                    "deny": "805308432"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060549",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "805308433"
+                }
+            ],
+            "name": "law-firm-advertising",
+            "rate_limit_per_user": 21600,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738509776621739",
+            "type": 0,
+            "position": 38,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954542",
+            "type": 0,
+            "position": 39,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "inspections",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954543",
+            "type": 0,
+            "position": 40,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "land-portal",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954544",
+            "type": 0,
+            "position": 41,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "business-portal",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954545",
+            "type": 0,
+            "position": 42,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "faction-portal",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954546",
+            "type": 0,
+            "position": 43,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954547",
+            "type": 0,
+            "position": 44,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "business-support",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954548",
+            "type": 0,
+            "position": 45,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "faction-support",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954549",
+            "type": 0,
+            "position": 46,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "1050624"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "land-support",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954550",
+            "type": 0,
+            "position": 47,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "ticket-transcript",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510023954551",
+            "type": 0,
+            "position": 48,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "staff-chat",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510233936002",
+            "type": 0,
+            "position": 49,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "staff-announcements",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510233936003",
+            "type": 0,
+            "position": 50,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "staff-information",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510233936004",
+            "type": 0,
+            "position": 51,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510233936005",
+            "type": 0,
+            "position": 52,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "dmv",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510233936006",
+            "type": 0,
+            "position": 53,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507876733091",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738508061016095",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026184",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026177",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738508061016096",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507767554093",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507960360983",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026182",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026185",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507767554089",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026178",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507767554090",
+                    "type": 0,
+                    "allow": "2147998784",
+                    "deny": "0"
+                }
+            ],
+            "name": "judge-report",
+            "topic": "Civilian Operations Assistance",
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510489649169",
+            "type": 2,
+            "position": 66,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Waiting Room",
+            "bitrate": 64000,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510489649170",
+            "type": 2,
+            "position": 67,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "bitrate": 64000,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510489649171",
+            "type": 2,
+            "position": 68,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Civilian Operations | Lounge",
+            "bitrate": 64000,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510716018819",
+            "type": 2,
+            "position": 69,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507927060542",
+                    "type": 0,
+                    "allow": "1051648",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507876733092",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "bitrate": 64000,
+            "parent_id": "1560738509776621731"
+        },
+        {
+            "id": "1560738510716018820",
+            "type": 4,
+            "position": 70,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "Frenkins Department of Public Safety"
+        },
+        {
+            "id": "1560738510716018821",
+            "type": 0,
+            "position": 71,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "fdps-shouts",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018822",
+            "type": 0,
+            "position": 72,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "fdps-info",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018823",
+            "type": 0,
+            "position": 73,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "2048",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "fdps-pager",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018824",
+            "type": 0,
+            "position": 74,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018825",
+            "type": 0,
+            "position": 75,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "fdps-chat",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018826",
+            "type": 0,
+            "position": 76,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "fdle-cmds",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018827",
+            "type": 0,
+            "position": 77,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588950",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "gov-chat",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510716018828",
+            "type": 0,
+            "position": 78,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507813552258",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "lt-gov-chat",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029005",
+            "type": 0,
+            "position": 79,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029006",
+            "type": 0,
+            "position": 80,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                }
+            ],
+            "name": "requests",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029007",
+            "type": 0,
+            "position": 81,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "prob-shouts",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029008",
+            "type": 0,
+            "position": 82,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "prob-info",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029009",
+            "type": 0,
+            "position": 83,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "prob-chat",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029010",
+            "type": 0,
+            "position": 84,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507792588945",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "3072"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029011",
+            "type": 0,
+            "position": 85,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588944",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507792588943",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                }
+            ],
+            "name": "riper-shouts",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029012",
+            "type": 0,
+            "position": 86,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588943",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                }
+            ],
+            "name": "riper-info",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029013",
+            "type": 0,
+            "position": 87,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507792588945",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "riper-chat",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738510997029014",
+            "type": 0,
+            "position": 88,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507792588945",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1048576",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯",
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738511542427709",
+            "type": 2,
+            "position": 89,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                }
+            ],
+            "name": "FDPS | Lounge",
+            "bitrate": 64000,
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738511542427710",
+            "type": 2,
+            "position": 90,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507792588941",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "1048576"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507780263972",
+                    "type": 0,
+                    "allow": "30409728",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507780263973",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507792588947",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "1048576"
+                }
+            ],
+            "name": "FDPS | Operations VC",
+            "bitrate": 64000,
+            "parent_id": "1560738510716018820"
+        },
+        {
+            "id": "1560738511542427711",
+            "type": 4,
+            "position": 91,
+            "name": "State Senate"
+        },
+        {
+            "id": "1560738511542427712",
+            "type": 0,
+            "position": 92,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "shout",
+            "parent_id": "1560738511542427711"
+        },
+        {
+            "id": "1560738511542427713",
+            "type": 0,
+            "position": 93,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "session-schedule",
+            "parent_id": "1560738511542427711"
+        },
+        {
+            "id": "1560738511542427714",
+            "type": 4,
+            "position": 94,
+            "name": "Judicial & Legal"
+        },
+        {
+            "id": "1560738511542427715",
+            "type": 0,
+            "position": 95,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507859693670",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507813552266",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507859693673",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507780263966",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507859693669",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                },
+                {
+                    "id": "1560738507813552267",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                }
+            ],
+            "name": "court-filings",
+            "parent_id": "1560738511542427714"
+        },
+        {
+            "id": "1560738511542427716",
+            "type": 0,
+            "position": 96,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "case-files",
+            "parent_id": "1560738511542427714"
+        },
+        {
+            "id": "1560738511542427717",
+            "type": 0,
+            "position": 97,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "court-appeals",
+            "parent_id": "1560738511542427714"
+        },
+        {
+            "id": "1560738511542427718",
+            "type": 0,
+            "position": 98,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "applications",
+            "parent_id": "1560738511542427714"
+        },
+        {
+            "id": "1560738511844544653",
+            "type": 0,
+            "position": 99,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263966",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507780263967",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "warrant-requests",
+            "parent_id": "1560738511542427714"
+        },
+        {
+            "id": "1560738511844544654",
+            "type": 4,
+            "position": 100,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "Courthouse Chambers"
+        },
+        {
+            "id": "1560738511844544655",
+            "type": 2,
+            "position": 101,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507780263967",
+                    "type": 0,
+                    "allow": "3146752",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Judge Chambers",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544654"
+        },
+        {
+            "id": "1560738511844544656",
+            "type": 2,
+            "position": 102,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Jury Chambers",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544654"
+        },
+        {
+            "id": "1560738511844544657",
+            "type": 4,
+            "position": 103,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360984",
+                    "type": 0,
+                    "allow": "36700672",
+                    "deny": "0"
+                }
+            ],
+            "name": "Offices"
+        },
+        {
+            "id": "1560738511844544658",
+            "type": 2,
+            "position": 104,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360984",
+                    "type": 0,
+                    "allow": "36700672",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Waiting Room",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544657"
+        },
+        {
+            "id": "1560738511844544659",
+            "type": 2,
+            "position": 105,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360985",
+                    "type": 0,
+                    "allow": "36701696",
+                    "deny": "12582912"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Governors Office",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544657"
+        },
+        {
+            "id": "1560738511844544660",
+            "type": 2,
+            "position": 106,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507960360986",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "LT Governor  Office",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544657"
+        },
+        {
+            "id": "1560738511844544661",
+            "type": 2,
+            "position": 107,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507960360988",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Attorney General Office",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544657"
+        },
+        {
+            "id": "1560738511844544662",
+            "type": 2,
+            "position": 108,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507960360987",
+                    "type": 0,
+                    "allow": "1049600",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "Secretary Of States Office",
+            "bitrate": 64000,
+            "parent_id": "1560738511844544657"
+        },
+        {
+            "id": "1560738512125304832",
+            "type": 4,
+            "position": 109,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "Server Logs"
+        },
+        {
+            "id": "1560738512125304833",
+            "type": 0,
+            "position": 110,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "mva-logs",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304834",
+            "type": 0,
+            "position": 111,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "server-logs",
+            "last_message_id": "1566981578909941850",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304835",
+            "type": 0,
+            "position": 112,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "mod-logs",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304836",
+            "type": 0,
+            "position": 113,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "automod-logs",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304837",
+            "type": 0,
+            "position": 114,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "moderator-only",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304838",
+            "type": 0,
+            "position": 115,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "ticket-logs",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304839",
+            "type": 0,
+            "position": 116,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "lawsuit-logs",
+            "parent_id": "1560738512125304832"
+        },
+        {
+            "id": "1560738512125304840",
+            "type": 4,
+            "position": 117,
+            "name": "House of Representative"
+        },
+        {
+            "id": "1560738512125304841",
+            "type": 0,
+            "position": 118,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3072"
+                },
+                {
+                    "id": "1560738507767554096",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "shout",
+            "parent_id": "1560738512125304840"
+        },
+        {
+            "id": "1560738512355983531",
+            "type": 0,
+            "position": 119,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1560738507767554096",
+                    "type": 0,
+                    "allow": "1024",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026180",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "3073"
+                }
+            ],
+            "name": "session-schedule",
+            "parent_id": "1560738512125304840"
+        },
+        {
+            "id": "1560738512355983532",
+            "type": 4,
+            "position": 120,
+            "permission_overwrites": [
+                {
+                    "id": "1560738507767554089",
+                    "type": 0,
+                    "allow": "805309457",
+                    "deny": "0"
+                },
+                {
+                    "id": "1560738507759026176",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1049600"
+                }
+            ],
+            "name": "Lawsuit Tickets"
+        }
+    ]
+}

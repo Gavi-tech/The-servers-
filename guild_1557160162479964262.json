@@ -1,0 +1,927 @@
+{
+    "id": "1557160162479964262",
+    "name": "elections",
+    "owner_id": "1353373278281924658",
+    "afk_timeout": 300,
+    "widget_enabled": false,
+    "verification_level": 1,
+    "default_message_notifications": 1,
+    "explicit_content_filter": 2,
+    "features": [],
+    "mfa_level": 0,
+    "system_channel_id": "1557160164627583059",
+    "system_channel_flags": 14,
+    "preferred_locale": "en-US",
+    "public_updates_channel_id": "0",
+    "nsfw_level": 0,
+    "premium_progress_bar_enabled": false,
+    "roles": [
+        {
+            "id": "1557160162479964262",
+            "name": "@everyone",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 0,
+            "permissions": "2222085186637377",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964263",
+            "name": "Sydney Directors",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 1,
+            "permissions": "1721826619162623",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964264",
+            "name": "🌊 COMMISSION DIRECTORS 🌊",
+            "color": 6932991,
+            "colors": {
+                "primary_color": 6932991,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 2,
+            "permissions": "1721826619162615",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964265",
+            "name": "Chief Commission Director",
+            "color": 2588415,
+            "colors": {
+                "primary_color": 2588415,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 3,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964266",
+            "name": "Deputy Commission Director",
+            "color": 2588415,
+            "colors": {
+                "primary_color": 2588415,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 4,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964267",
+            "name": "Executive Commission Director",
+            "color": 2588415,
+            "colors": {
+                "primary_color": 2588415,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 5,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964268",
+            "name": "🛰️ Coordinators 🛰️",
+            "color": 39935,
+            "colors": {
+                "primary_color": 39935,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 6,
+            "permissions": "1721807559716807",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964269",
+            "name": "Coordinator 1",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 7,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964270",
+            "name": "Coordinator 2",
+            "color": 3447003,
+            "colors": {
+                "primary_color": 3447003,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 8,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162479964271",
+            "name": "💻 Admins 💻",
+            "color": 3066993,
+            "colors": {
+                "primary_color": 3066993,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 9,
+            "permissions": "595907489287873",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745605",
+            "name": "Senior Admin",
+            "color": 2067276,
+            "colors": {
+                "primary_color": 2067276,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 10,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745606",
+            "name": "Admin",
+            "color": 2067276,
+            "colors": {
+                "primary_color": 2067276,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 11,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745607",
+            "name": "🖌️ Moderators 🖌️",
+            "color": 10181046,
+            "colors": {
+                "primary_color": 10181046,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 12,
+            "permissions": "577628108033729",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745608",
+            "name": "Senior Moderator",
+            "color": 7419530,
+            "colors": {
+                "primary_color": 7419530,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 13,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745609",
+            "name": "Moderator",
+            "color": 7419530,
+            "colors": {
+                "primary_color": 7419530,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 14,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745610",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 15,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745611",
+            "name": "🛰️ COE STAFF  🛰️",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 16,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745612",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 17,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745613",
+            "name": "🦘 • lord Mayor",
+            "color": 227525,
+            "colors": {
+                "primary_color": 227525,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 18,
+            "permissions": "577215791435457",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162496745614",
+            "name": "🐨 • Lord Vice Mayor",
+            "color": 227525,
+            "colors": {
+                "primary_color": 227525,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 19,
+            "permissions": "577215791435457",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193378",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 20,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193379",
+            "name": "⛵ • Chief Of Staff",
+            "color": 34559,
+            "colors": {
+                "primary_color": 34559,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 21,
+            "permissions": "577215791435329",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193380",
+            "name": "🍃 • Deputy Chief Of Staff",
+            "color": 34559,
+            "colors": {
+                "primary_color": 34559,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 22,
+            "permissions": "577078352219713",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193381",
+            "name": "🧑‍💼 • Executive Advisor",
+            "color": 34559,
+            "colors": {
+                "primary_color": 34559,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 23,
+            "permissions": "577215791173121",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193382",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 24,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193383",
+            "name": "⚡ • Candidate",
+            "color": 15844367,
+            "colors": {
+                "primary_color": 15844367,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 25,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193384",
+            "name": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 26,
+            "permissions": "0",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1557160162509193385",
+            "name": "Civilian",
+            "color": 3066993,
+            "colors": {
+                "primary_color": 3066993,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": true,
+            "position": 27,
+            "permissions": "567904302075457",
+            "managed": false,
+            "mentionable": false,
+            "flags": 0
+        },
+        {
+            "id": "1586086237981253645",
+            "name": "Xenon",
+            "color": 0,
+            "colors": {
+                "primary_color": 0,
+                "secondary_color": null,
+                "tertiary_color": null
+            },
+            "hoist": false,
+            "position": 1,
+            "permissions": "8",
+            "managed": true,
+            "mentionable": false,
+            "tags": {
+                "bot_id": "416358583220043796"
+            },
+            "flags": 0
+        }
+    ],
+    "emojis": [],
+    "stickers": [],
+    "channels": [
+        {
+            "id": "1557160164627583057",
+            "type": 0,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                }
+            ],
+            "name": "moderator-only"
+        },
+        {
+            "id": "1557160164627583058",
+            "type": 4,
+            "position": 1,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964263",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "🚀・𝗛𝗤"
+        },
+        {
+            "id": "1557160164627583059",
+            "type": 0,
+            "position": 2,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964263",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "👋・welcome",
+            "last_message_id": "1586086244654522369",
+            "parent_id": "1557160164627583058"
+        },
+        {
+            "id": "1557160164627583060",
+            "type": 0,
+            "position": 3,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964263",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "📜・rules",
+            "parent_id": "1557160164627583058"
+        },
+        {
+            "id": "1557160164627583061",
+            "type": 0,
+            "position": 4,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964263",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "📢・announcements",
+            "parent_id": "1557160164627583058"
+        },
+        {
+            "id": "1557160164627583062",
+            "type": 4,
+            "position": 5,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "6755399441222656",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                }
+            ],
+            "name": "🗳️・𝗘𝗟𝗘𝗖𝗧𝗜𝗢𝗡𝗦"
+        },
+        {
+            "id": "1557160164627583063",
+            "type": 0,
+            "position": 6,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "6755399441222656",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                }
+            ],
+            "name": "📅・election-calendar",
+            "parent_id": "1557160164627583062"
+        },
+        {
+            "id": "1557160164627583064",
+            "type": 0,
+            "position": 7,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "6755399441222656",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                }
+            ],
+            "name": "📋・candidate-register",
+            "parent_id": "1557160164627583062"
+        },
+        {
+            "id": "1557160164627583065",
+            "type": 0,
+            "position": 8,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "6755399441222656",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                }
+            ],
+            "name": "📊・election-results",
+            "parent_id": "1557160164627583062"
+        },
+        {
+            "id": "1557160164627583066",
+            "type": 0,
+            "position": 9,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162479964268",
+                    "type": 0,
+                    "allow": "6755399441222656",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "2048"
+                },
+                {
+                    "id": "1557160162479964264",
+                    "type": 0,
+                    "allow": "134144",
+                    "deny": "0"
+                }
+            ],
+            "name": "📣・newspaper",
+            "parent_id": "1557160164627583062"
+        },
+        {
+            "id": "1557160164812005528",
+            "type": 4,
+            "position": 10,
+            "name": "💬・𝗣𝗨𝗕𝗟𝗜𝗖"
+        },
+        {
+            "id": "1557160164812005529",
+            "type": 0,
+            "position": 11,
+            "name": "💬・general",
+            "parent_id": "1557160164812005528"
+        },
+        {
+            "id": "1557160164812005530",
+            "type": 0,
+            "position": 12,
+            "name": "❓・help-desk",
+            "parent_id": "1557160164812005528"
+        },
+        {
+            "id": "1557160164812005531",
+            "type": 0,
+            "position": 13,
+            "name": "⚠️・electoral-complaints",
+            "parent_id": "1557160164812005528"
+        },
+        {
+            "id": "1557160164812005532",
+            "type": 4,
+            "position": 14,
+            "name": "👥・𝗖𝗔𝗡𝗗𝗜𝗗𝗔𝗧𝗘𝗦"
+        },
+        {
+            "id": "1557160164812005533",
+            "type": 0,
+            "position": 15,
+            "name": "📣・campaign-information",
+            "parent_id": "1557160164812005532"
+        },
+        {
+            "id": "1557160164812005534",
+            "type": 0,
+            "position": 16,
+            "name": "📣・campaign",
+            "parent_id": "1557160164812005532"
+        },
+        {
+            "id": "1557160164812005535",
+            "type": 4,
+            "position": 17,
+            "name": "🎙️・𝗩𝗢𝗜𝗖𝗘"
+        },
+        {
+            "id": "1557160164812005536",
+            "type": 2,
+            "position": 18,
+            "name": "🔊・COE Lobby",
+            "bitrate": 64000,
+            "parent_id": "1557160164812005535"
+        },
+        {
+            "id": "1557160164812005537",
+            "type": 2,
+            "position": 19,
+            "name": "🔊・VOICE 1",
+            "bitrate": 64000,
+            "parent_id": "1557160164812005535"
+        },
+        {
+            "id": "1557160164942024824",
+            "type": 2,
+            "position": 20,
+            "name": "VOICE 2",
+            "bitrate": 64000,
+            "parent_id": "1557160164812005535"
+        },
+        {
+            "id": "1557160164942024825",
+            "type": 4,
+            "position": 21,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162496745611",
+                    "type": 0,
+                    "allow": "274877910016",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1557160162496745612",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "🔒・𝗦𝗧𝗔𝗙𝗙"
+        },
+        {
+            "id": "1557160164942024826",
+            "type": 0,
+            "position": 22,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162496745611",
+                    "type": 0,
+                    "allow": "274877910016",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1557160162496745612",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "🛡️・staff-chat",
+            "parent_id": "1557160164942024825"
+        },
+        {
+            "id": "1557160164942024827",
+            "type": 0,
+            "position": 23,
+            "permission_overwrites": [
+                {
+                    "id": "1557160162496745611",
+                    "type": 0,
+                    "allow": "274877910016",
+                    "deny": "0"
+                },
+                {
+                    "id": "1557160162479964262",
+                    "type": 0,
+                    "allow": "0",
+                    "deny": "1024"
+                },
+                {
+                    "id": "1557160162496745612",
+                    "type": 0,
+                    "allow": "3072",
+                    "deny": "0"
+                }
+            ],
+            "name": "📣・staff-announcements",
+            "parent_id": "1557160164942024825"
+        }
+    ]
+}
